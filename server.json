@@ -1,0 +1,69 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ZaguanLabs/atlas-scout",
+  "title": "Atlas Scout",
+  "description": "Local, read-only structural code navigation and bounded dependency analysis for source repositories.",
+  "version": "1.0.0-preview.25",
+  "websiteUrl": "https://atlasscout.dev/docs",
+  "repository": {
+    "url": "https://github.com/ZaguanLabs/atlas-scout-mcp",
+    "source": "github",
+    "id": "1319456183"
+  },
+  "icons": [
+    {
+      "src": "https://atlasscout.dev/apple-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/ZaguanLabs/atlas-scout-mcp/releases/download/v1.0.0-preview.25/atlas-scout-mcp-1.0.0-preview.25-aarch64-apple-darwin.mcpb",
+      "version": "1.0.0-preview.25",
+      "fileSha256": "cfd13b88e5eb10a62153b39aeb7bcce8f70bebeee11642573aaa5078b1d89a08",
+      "transport": {
+        "type": "stdio"
+      }
+    },
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/ZaguanLabs/atlas-scout-mcp/releases/download/v1.0.0-preview.25/atlas-scout-mcp-1.0.0-preview.25-aarch64-unknown-linux-gnu.mcpb",
+      "version": "1.0.0-preview.25",
+      "fileSha256": "1445860b45466164eed1a9b223dc2ce9f9c16e9350918b5042507750300b4692",
+      "transport": {
+        "type": "stdio"
+      }
+    },
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/ZaguanLabs/atlas-scout-mcp/releases/download/v1.0.0-preview.25/atlas-scout-mcp-1.0.0-preview.25-x86_64-pc-windows-msvc.mcpb",
+      "version": "1.0.0-preview.25",
+      "fileSha256": "a5c7c8e843158127f8167f7a3488fffa76b807acaef539b9dda68af3a087301c",
+      "transport": {
+        "type": "stdio"
+      }
+    },
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/ZaguanLabs/atlas-scout-mcp/releases/download/v1.0.0-preview.25/atlas-scout-mcp-1.0.0-preview.25-x86_64-unknown-linux-gnu.mcpb",
+      "version": "1.0.0-preview.25",
+      "fileSha256": "348a880b83dd32aedcc2c8fc0dacb87ae046dcddaf1ccf6f3e47a6ffc708e34b",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "com.zaguanlabs.atlasscout": {
+        "channel": "preview",
+        "releaseManifestSha256": "d6326fa324c74947f9d8afa59f267aeb890aec66a28938a1a30289a0a5ce4f92",
+        "mcpbCli": "@anthropic-ai/mcpb@2.1.2"
+      }
+    }
+  }
+}

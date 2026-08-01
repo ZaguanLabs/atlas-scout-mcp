@@ -1,0 +1,64 @@
+{
+  "$schema": "https://raw.githubusercontent.com/modelcontextprotocol/mcpb/main/schemas/mcpb-manifest-v0.3.schema.json",
+  "manifest_version": "0.3",
+  "name": "atlas-scout",
+  "display_name": "Atlas Scout",
+  "version": "1.0.0-preview.25",
+  "description": "Local, read-only structural code navigation for AI coding agents",
+  "long_description": "Atlas Scout builds a local SQLite symbol index and provides bounded definitions, source ranges, references, static call relationships, architecture summaries, and edit-impact evidence over stdio MCP. Free exposes permanent lookup tools; an authorized Pro snapshot adds connected-understanding tools.",
+  "author": {
+    "name": "Zaguán Labs",
+    "email": "support@atlasscout.dev",
+    "url": "https://atlasscout.dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ZaguanLabs/atlas-scout-mcp"
+  },
+  "homepage": "https://atlasscout.dev",
+  "documentation": "https://atlasscout.dev/docs",
+  "support": "https://github.com/ZaguanLabs/atlas-scout-mcp/issues",
+  "server": {
+    "type": "binary",
+    "entry_point": "server/atlas-scout",
+    "mcp_config": {
+      "command": "${__dirname}/server/atlas-scout",
+      "args": [
+        "mcp"
+      ],
+      "env": {}
+    }
+  },
+  "tools": [
+    {
+      "name": "symbol_search",
+      "description": "Find indexed definitions when the source location is unknown"
+    },
+    {
+      "name": "symbol_outline",
+      "description": "List indexed symbols and exact source ranges in a known file"
+    },
+    {
+      "name": "symbol_references",
+      "description": "Find bounded structural references to an indexed symbol"
+    }
+  ],
+  "tools_generated": true,
+  "keywords": [
+    "code-navigation",
+    "static-analysis",
+    "symbols",
+    "references",
+    "local-index",
+    "mcp"
+  ],
+  "license": "Proprietary",
+  "privacy_policies": [
+    "https://atlasscout.dev/legal/privacy"
+  ],
+  "compatibility": {
+    "platforms": [
+      "linux"
+    ]
+  }
+}

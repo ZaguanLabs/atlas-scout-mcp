@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0-preview.25",
+  "tag": "v1.0.0-preview.25",
+  "releaseManifest": {
+    "url": "https://download.atlasscout.dev/preview/1.0.0-preview.25/release.json",
+    "sha256": "d6326fa324c74947f9d8afa59f267aeb890aec66a28938a1a30289a0a5ce4f92"
+  },
+  "mcpbCliVersion": "2.1.2",
+  "artifacts": [
+    {
+      "target": "aarch64-apple-darwin",
+      "platform": "darwin",
+      "filename": "atlas-scout-1.0.0-preview.25-aarch64-apple-darwin.tar.gz",
+      "bytes": 12571537,
+      "sha256": "e8d4db2e8fdc997d5f2f217a9635d7219e210d964a02b015b411fa281d9b4286",
+      "binary": "atlas-scout"
+    },
+    {
+      "target": "aarch64-unknown-linux-gnu",
+      "platform": "linux",
+      "filename": "atlas-scout-1.0.0-preview.25-aarch64-unknown-linux-gnu.tar.gz",
+      "bytes": 14841065,
+      "sha256": "cb3ab7f812edeb811293c13c81bf54885572ad289a4ea604f3bef79277bc44e1",
+      "binary": "atlas-scout"
+    },
+    {
+      "target": "x86_64-pc-windows-msvc",
+      "platform": "win32",
+      "filename": "atlas-scout-1.0.0-preview.25-x86_64-pc-windows-msvc.zip",
+      "bytes": 13602132,
+      "sha256": "298bd5000220cd07a20204b5440cf2685f24e9aaac2d61ef6e2dc381e9f30e01",
+      "binary": "atlas-scout.exe"
+    },
+    {
+      "target": "x86_64-unknown-linux-gnu",
+      "platform": "linux",
+      "filename": "atlas-scout-1.0.0-preview.25-x86_64-unknown-linux-gnu.tar.gz",
+      "bytes": 15740608,
+      "sha256": "1e20cd7f3a0ca9867b4b75d7bdfe6bebe5020065f1d9c2477909b5448ed4471b",
+      "binary": "atlas-scout"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+Atlas Scout MCP packaging
+Copyright 2026 ZaguanLabs
+
+This repository's packaging metadata, build scripts, and documentation are
+licensed under Apache License 2.0.
+
+Atlas Scout itself is a separate proprietary product. The Atlas Scout
+executables and the product materials copied into MCPB release assets are not
+licensed under Apache License 2.0. They remain subject to the Atlas Scout
+Proprietary License and EULA included in every bundle.
