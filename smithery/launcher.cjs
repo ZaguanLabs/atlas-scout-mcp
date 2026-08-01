@@ -7,7 +7,6 @@ const path = require("node:path");
 
 const executables = {
   "darwin-arm64": "aarch64-apple-darwin/atlas-scout",
-  "linux-arm64": "aarch64-unknown-linux-gnu/atlas-scout",
   "linux-x64": "x86_64-unknown-linux-gnu/atlas-scout",
   "win32-x64": "x86_64-pc-windows-msvc/atlas-scout.exe",
 };
@@ -17,7 +16,8 @@ const relativeExecutable = executables[platformKey];
 
 if (!relativeExecutable) {
   console.error(
-    `Atlas Scout does not provide a binary for ${process.platform}/${process.arch}.`,
+    `The Smithery Atlas Scout bundle does not provide a binary for ${process.platform}/${process.arch}. ` +
+      "Use the target-specific MCPB packages at https://github.com/ZaguanLabs/atlas-scout-mcp/releases instead.",
   );
   process.exit(1);
 }

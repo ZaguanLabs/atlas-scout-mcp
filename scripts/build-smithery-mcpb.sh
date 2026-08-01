@@ -15,7 +15,6 @@ mkdir -p "${stage}/server/bin"
 
 for target in \
   aarch64-apple-darwin \
-  aarch64-unknown-linux-gnu \
   x86_64-unknown-linux-gnu \
   x86_64-pc-windows-msvc; do
   mkdir -p "${stage}/server/bin/${target}"
@@ -45,6 +44,9 @@ jq \
    | .server.entry_point = "server/launcher.cjs"
    | .server.mcp_config.command = "node"
    | .server.mcp_config.args = [$launcher_path, "mcp"]
+   | del(.tools)
+   | .tools_generated = false
+   | .long_description += " The Smithery artifact supports macOS on ARM64 and Linux or Windows on x86-64. Linux ARM64 users should install a target-specific MCPB release from the official MCP Registry."
    | .compatibility.platforms = ["darwin", "linux", "win32"]
    | .compatibility.runtimes = {"node": ">=18.0.0"}' \
   "${repo_root}/manifest.template.json" > "${stage}/manifest.json"

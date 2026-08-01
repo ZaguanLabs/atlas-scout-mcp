@@ -55,11 +55,13 @@ build the universal package:
 ./scripts/build-smithery-mcpb.sh
 ```
 
-That package contains the same four verified native executables and a small
+That package contains three of the same verified native executables and a small
 Node.js launcher that selects the matching operating system and CPU at startup.
-It supports macOS/ARM64, Linux/ARM64, Linux/x86-64, and Windows/x86-64 and
-requires Node.js 18 or newer. Atlas Scout itself remains a native executable;
-the launcher is used only for cross-platform MCPB distribution.
+It supports macOS/ARM64, Linux/x86-64, and Windows/x86-64 and requires Node.js
+18 or newer. Smithery currently limits MCPB uploads to 25 MB, so Linux/ARM64
+users should install its target-specific package from the official MCP Registry
+or GitHub release. Atlas Scout itself remains a native executable; the launcher
+is used only for cross-platform MCPB distribution.
 
 The official MCPB CLI records the packaging time in each ZIP. Rebuilding
 verifies and packages the same native inputs, but does not promise a
