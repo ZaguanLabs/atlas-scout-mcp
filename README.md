@@ -48,6 +48,19 @@ The script downloads only immutable Preview 25 release objects from
 native target per `.mcpb` file. Generated artifacts remain under `dist/` and
 are not committed to Git.
 
+For directories that accept only one downloadable MCPB artifact per listing,
+build the universal package:
+
+```bash
+./scripts/build-smithery-mcpb.sh
+```
+
+That package contains the same four verified native executables and a small
+Node.js launcher that selects the matching operating system and CPU at startup.
+It supports macOS/ARM64, Linux/ARM64, Linux/x86-64, and Windows/x86-64 and
+requires Node.js 18 or newer. Atlas Scout itself remains a native executable;
+the launcher is used only for cross-platform MCPB distribution.
+
 The official MCPB CLI records the packaging time in each ZIP. Rebuilding
 verifies and packages the same native inputs, but does not promise a
 byte-identical `.mcpb` digest. The immutable release-asset digests used by MCP
