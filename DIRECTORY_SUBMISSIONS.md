@@ -6,7 +6,7 @@ Status recorded on 2026-08-01 for Atlas Scout `1.0.0-preview.25`.
 |---|---|---|
 | Official MCP Registry | Published | [`io.github.ZaguanLabs/atlas-scout`](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.ZaguanLabs%2Fatlas-scout/versions/1.0.0-preview.25) |
 | PulseMCP | Automatic intake pending | PulseMCP's submission page says it ingests the Official MCP Registry daily and processes new entries weekly. The Registry publication is therefore the submission of record. |
-| Smithery | Published | [`zaguanlabs/atlas-scout`](https://smithery.ai/servers/zaguanlabs/atlas-scout), deployment `d256c10f-e2f4-4664-9ebe-b150a7045e1e` |
+| Smithery | Published | [`zaguanlabs/atlas-scout`](https://smithery.ai/servers/zaguanlabs/atlas-scout), deployment `53eef24f-4959-4932-8664-8454e482c42a` |
 | mcp.so | Submitted for free review | [`chatmcp/mcpso#3397`](https://github.com/chatmcp/mcpso/issues/3397) |
 
 ## PulseMCP follow-up
