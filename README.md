@@ -1,5 +1,7 @@
 # Atlas Scout MCP Registry packaging
 
+[![smithery badge](https://smithery.ai/badge/zaguanlabs/atlas-scout)](https://smithery.ai/servers/zaguanlabs/atlas-scout)
+
 This repository contains the inspectable packaging metadata and locked build
 recipe used to publish Atlas Scout to the official MCP Registry.
 
