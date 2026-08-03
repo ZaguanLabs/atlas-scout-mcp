@@ -1,43 +1,43 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.0-preview.25",
-  "tag": "v1.0.0-preview.25",
+  "version": "1.0.0-preview.26",
+  "tag": "v1.0.0-preview.26",
   "releaseManifest": {
-    "url": "https://download.atlasscout.dev/preview/1.0.0-preview.25/release.json",
-    "sha256": "d6326fa324c74947f9d8afa59f267aeb890aec66a28938a1a30289a0a5ce4f92"
+    "url": "https://download.atlasscout.dev/preview/1.0.0-preview.26/release.json",
+    "sha256": "6f09cfaa5b789dde61bf5b98fb9a39022c9e0684261261ba4d5a1769cf229128"
   },
   "mcpbCliVersion": "2.1.2",
   "artifacts": [
     {
       "target": "aarch64-apple-darwin",
       "platform": "darwin",
-      "filename": "atlas-scout-1.0.0-preview.25-aarch64-apple-darwin.tar.gz",
-      "bytes": 12571537,
-      "sha256": "e8d4db2e8fdc997d5f2f217a9635d7219e210d964a02b015b411fa281d9b4286",
+      "filename": "atlas-scout-1.0.0-preview.26-aarch64-apple-darwin.tar.gz",
+      "bytes": 12987308,
+      "sha256": "5c8aee03581734c646f5971b99aff3df4b65cb3a5843c81951dc6aa19982085e",
       "binary": "atlas-scout"
     },
     {
       "target": "aarch64-unknown-linux-gnu",
       "platform": "linux",
-      "filename": "atlas-scout-1.0.0-preview.25-aarch64-unknown-linux-gnu.tar.gz",
-      "bytes": 14841065,
-      "sha256": "cb3ab7f812edeb811293c13c81bf54885572ad289a4ea604f3bef79277bc44e1",
+      "filename": "atlas-scout-1.0.0-preview.26-aarch64-unknown-linux-gnu.tar.gz",
+      "bytes": 15263281,
+      "sha256": "e7eae33426c1e4c8c097bb1f05bddcbd2a4e4fcd2fa5e5e3b3c68db95d6a8832",
       "binary": "atlas-scout"
     },
     {
       "target": "x86_64-pc-windows-msvc",
       "platform": "win32",
-      "filename": "atlas-scout-1.0.0-preview.25-x86_64-pc-windows-msvc.zip",
-      "bytes": 13602132,
-      "sha256": "298bd5000220cd07a20204b5440cf2685f24e9aaac2d61ef6e2dc381e9f30e01",
+      "filename": "atlas-scout-1.0.0-preview.26-x86_64-pc-windows-msvc.zip",
+      "bytes": 14063137,
+      "sha256": "ecd141dd58c3c459c880f4450593b373a0499914c4e8841a7b7ea8a33c40a57c",
       "binary": "atlas-scout.exe"
     },
     {
       "target": "x86_64-unknown-linux-gnu",
       "platform": "linux",
-      "filename": "atlas-scout-1.0.0-preview.25-x86_64-unknown-linux-gnu.tar.gz",
-      "bytes": 15740608,
-      "sha256": "1e20cd7f3a0ca9867b4b75d7bdfe6bebe5020065f1d9c2477909b5448ed4471b",
+      "filename": "atlas-scout-1.0.0-preview.26-x86_64-unknown-linux-gnu.tar.gz",
+      "bytes": 16209044,
+      "sha256": "c65d3ff1541acf21e839ed53ebb972a5535821a37372a07ce0489fc94620681d",
       "binary": "atlas-scout"
     }
   ]
