@@ -1,13 +1,13 @@
 # Directory submission status
 
-Status recorded on 2026-08-01 for Atlas Scout `1.0.0-preview.25`.
+Status recorded on 2026-08-03 for Atlas Scout `1.0.0-preview.26`.
 
 | Directory | Status | Evidence |
 |---|---|---|
-| Official MCP Registry | Published | [`io.github.ZaguanLabs/atlas-scout`](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.ZaguanLabs%2Fatlas-scout/versions/1.0.0-preview.25) |
+| Official MCP Registry | Published | [`io.github.ZaguanLabs/atlas-scout`](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.ZaguanLabs%2Fatlas-scout/versions/1.0.0-preview.26), published by [workflow run 30802655361](https://github.com/ZaguanLabs/atlas-scout-mcp/actions/runs/30802655361) |
 | PulseMCP | Automatic intake pending | PulseMCP's submission page says it ingests the Official MCP Registry daily and processes new entries weekly. The Registry publication is therefore the submission of record. |
-| Smithery | Published | [`zaguanlabs/atlas-scout`](https://smithery.ai/servers/zaguanlabs/atlas-scout), deployment `53eef24f-4959-4932-8664-8454e482c42a` |
-| mcp.so | Submitted for free review | [`chatmcp/mcpso#3397`](https://github.com/chatmcp/mcpso/issues/3397) |
+| Smithery | Published | [`zaguanlabs/atlas-scout`](https://smithery.ai/servers/zaguanlabs/atlas-scout), deployment `53dc0cd5-0826-4fa6-8579-3c24dc7c9520` |
+| mcp.so | Submission updated; free review pending | [`chatmcp/mcpso#3397`](https://github.com/chatmcp/mcpso/issues/3397) |
 
 ## PulseMCP follow-up
 
@@ -32,4 +32,4 @@ manifest disclose this limitation.
 
 The Smithery bundle requires Node.js 18 or newer only for its small platform
 launcher. Atlas Scout itself remains one of the original, verified native
-executables from the signed Preview 25 release.
+executables from the signed Preview 26 release.

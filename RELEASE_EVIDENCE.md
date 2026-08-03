@@ -9,6 +9,12 @@
 
 **MCPB CLI:** `@anthropic-ai/mcpb@2.1.2`
 
+**GitHub MCPB release:**
+<https://github.com/ZaguanLabs/atlas-scout-mcp/releases/tag/v1.0.0-preview.26>
+
+**Official MCP Registry record:**
+<https://registry.modelcontextprotocol.io/v0.1/servers/io.github.ZaguanLabs%2Fatlas-scout/versions/1.0.0-preview.26>
+
 ## Release assets
 
 | Target | Bytes | MCPB SHA-256 | Embedded `atlas-scout` SHA-256 |
@@ -17,6 +23,11 @@
 | `aarch64-unknown-linux-gnu` | 8,132,289 | `166b010db6e860438e379f61e7149c175469c3f7001d3f2d2f49736ddd1f6b37` | `1449f577f047db903ea18df44a83892322a7e0ff7ea883eb8d057c16e2e0f792` |
 | `x86_64-pc-windows-msvc` | 7,555,764 | `c42592163e3a8e71b817f887bf600198021e8cd8f3210d3115f4985c307eafd9` | `3df51def0d22276a1b9357eb143b8487e5b2f7875ccddab776847a06a6e5b1d1` |
 | `x86_64-unknown-linux-gnu` | 8,720,419 | `13d46e4971cb3ee8a7f42afcea37bb95c192cd17079d2d7507ffd6bc20abd03c` | `df7c68ee0f64a3048884debe65eecf8776d2bf3e4bbfbd118b241cfee34cfe86` |
+
+The Smithery universal MCPB contains macOS/ARM64, Linux/x86-64, and Windows/x86-64. It is
+23,057,882 bytes with SHA-256
+`7bcf25176e02858ab4243d6d312facb234a544ec74d1ff3051e77d1045cd4701` and was published as
+deployment `53dc0cd5-0826-4fa6-8579-3c24dc7c9520`.
 
 Each source release archive matched the target, filename, byte length, and
 SHA-256 locked in `release-lock.json` and the signed public `release.json` before
@@ -31,6 +42,9 @@ its native MCP executable was extracted.
   `server/atlas-scout`.
 - The bundled Linux x86-64 executable completed an MCP `initialize` request
   using protocol `2025-06-18` and returned its complete `tools/list` response.
+- The Smithery deployment exposes all 14 tools and the Preview 26 `symbol_schema` descriptions.
+- Official Registry [workflow run 30802655361](https://github.com/ZaguanLabs/atlas-scout-mcp/actions/runs/30802655361)
+  validated and published `server.json`; the resulting record is active and marked latest.
 - The release assets are not X.509-signed MCPB files. Integrity is enforced by
   the immutable SHA-256 values in `server.json`; the source release separately
   provides OpenPGP signatures and Sigstore provenance. Preview runtime binaries
