@@ -13,17 +13,20 @@ proves the organization identity from the repository workflow instead.
 
 1. Build and validate all target-specific MCPB assets.
 2. Record their exact SHA-256 digests in `server.json` and release evidence.
-3. Commit the metadata and create a signed version tag.
-4. Upload the exact MCPB files to the matching public GitHub release.
-5. Confirm every GitHub asset digest and public release URL.
-6. Run the `Publish to MCP Registry` workflow manually for an existing tag, or
-   let a new `v*` tag trigger it automatically.
+3. Commit the metadata, create a signed version tag, and push both commit and tag.
+4. Create the matching public GitHub prerelease and upload the exact MCPB files.
+5. Confirm every GitHub asset digest and download every public release URL back
+   to its expected SHA-256.
+6. Run the `Publish to MCP Registry` workflow manually from `main` only after
+   step 5 passes.
 7. Query the Registry API for the exact server name and version.
 
 Registry versions are immutable. Metadata corrections require a new unique
 server version, and the preview Registry currently offers no ordinary
 unpublish operation. Complete package-access and digest checks before running
-the publication job.
+the publication job. The workflow deliberately has no tag trigger: GitHub emits
+the tag event before separately uploaded release assets are necessarily public,
+so an automatic publication can race package availability.
 
 ## Publisher lock
 
