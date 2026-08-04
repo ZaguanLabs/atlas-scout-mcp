@@ -26,8 +26,8 @@
 
 The Smithery universal MCPB contains macOS/ARM64, Linux/x86-64, and Windows/x86-64. It is
 23,132,588 bytes with SHA-256
-`eb5f4b849239ac8a49c1fdc4d7e84cd0467f47135b3af8bd8c11da4c0e02e056`. Its deployment identifier
-is recorded after Smithery accepts these exact bytes.
+`eb5f4b849239ac8a49c1fdc4d7e84cd0467f47135b3af8bd8c11da4c0e02e056` and was published as
+deployment `6ae4d255-4954-4a72-a143-c96553d0d41c`.
 
 Each source release archive matched the target, filename, byte length, and
 SHA-256 locked in `release-lock.json` and the signed public `release.json` before
@@ -42,7 +42,14 @@ its native MCP executable was extracted.
   `server/atlas-scout`.
 - The bundled Linux x86-64 executable completed an MCP `initialize` request
   using protocol `2025-06-18` and returned its complete `tools/list` response.
-- The local Smithery launcher exposed all 14 tools and the Preview 27 server identity before upload.
+- The Smithery deployment exposes all 14 tools and the Preview 27 `symbol_schema` descriptions.
+- Official Registry [workflow run 30942014586](https://github.com/ZaguanLabs/atlas-scout-mcp/actions/runs/30942014586)
+  validated and published `server.json`; the resulting record is active and marked latest.
+- Tag-triggered workflow run
+  [30941936279](https://github.com/ZaguanLabs/atlas-scout-mcp/actions/runs/30941936279)
+  reached the Registry before GitHub finished uploading the release assets and was rejected because
+  the first MCPB URL still returned HTTP `404`. No Registry version was created by that failed run.
+  The workflow is now manual-only so future publication begins after public asset verification.
 - The release assets are not X.509-signed MCPB files. Integrity is enforced by
   the immutable SHA-256 values in `server.json`; the source release separately
   provides OpenPGP signatures and Sigstore provenance. Preview runtime binaries
