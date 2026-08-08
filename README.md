@@ -19,7 +19,7 @@ asset matching your operating system and CPU architecture. Each bundle starts:
 atlas-scout mcp
 ```
 
-The current Preview 27 target matrix is:
+The current Preview 28 target matrix is:
 
 | Target | Minimum platform |
 |---|---|
@@ -34,7 +34,7 @@ and do not weaken operating-system or organization security controls.
 
 ## Reproduce the MCPB artifacts
 
-The build is locked to Atlas Scout `1.0.0-preview.27`, the exact signed public
+The build is locked to Atlas Scout `1.0.0-preview.28`, the exact signed public
 release-manifest digest, all four source-archive digests and byte lengths, and
 `@anthropic-ai/mcpb` `2.1.2`.
 
@@ -45,7 +45,7 @@ Requirements: Bash, curl, jq, Node.js/npm, sha256sum, tar, and unzip.
 (cd dist/packages && sha256sum --check SHA256SUMS)
 ```
 
-The script downloads only immutable Preview 27 release objects from
+The script downloads only immutable Preview 28 release objects from
 `download.atlasscout.dev`, verifies them before extraction, and packages one
 native target per `.mcpb` file. Generated artifacts remain under `dist/` and
 are not committed to Git.
@@ -72,7 +72,7 @@ clients are recorded in `server.json` and `RELEASE_EVIDENCE.md`.
 
 The source archives additionally provide OpenPGP signatures, Sigstore bundles,
 SPDX SBOMs, and aggregate checksums through the [signed public release
-manifest](https://download.atlasscout.dev/preview/1.0.0-preview.27/release.json).
+manifest](https://download.atlasscout.dev/preview/1.0.0-preview.28/release.json).
 
 ## Licensing boundary
 

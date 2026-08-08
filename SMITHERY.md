@@ -7,7 +7,7 @@ Build and validate the Smithery-specific MCPB artifact with:
 ```
 
 The output is
-`dist/smithery/atlas-scout-mcp-1.0.0-preview.27-universal.mcpb`.
+`dist/smithery/atlas-scout-mcp-1.0.0-preview.28-universal.mcpb`.
 
 ## Why the documented API is used
 
