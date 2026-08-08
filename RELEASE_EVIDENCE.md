@@ -9,10 +9,10 @@
 
 **MCPB CLI:** `@anthropic-ai/mcpb@2.1.2`
 
-**Expected GitHub MCPB release:**
+**GitHub MCPB release:**
 <https://github.com/ZaguanLabs/atlas-scout-mcp/releases/tag/v1.0.0-preview.28>
 
-**Expected Official MCP Registry record:**
+**Official MCP Registry record:**
 <https://registry.modelcontextprotocol.io/v0.1/servers/io.github.ZaguanLabs%2Fatlas-scout/versions/1.0.0-preview.28>
 
 ## Immutable package candidates
@@ -24,26 +24,33 @@
 | `x86_64-pc-windows-msvc` | 7,641,140 | `117964a3ce8545f951311a1e797d00a5aae44e5c946d0391c99fbdc26881f513` | `eb214b70f689f54daf5a534aa8c6c2d774ceff583fd83bcdc76377ca23074859` |
 | `x86_64-unknown-linux-gnu` | 8,812,573 | `3aa369b549337c4789aa066fef366d697b35c2692fc6e704f8258c8be84ce167` | `5bfa61c7e3eb5f9e18bba41b0a3aba9b2042bbace82f9880356f80457d1688a7` |
 
-The Smithery universal MCPB candidate contains macOS/ARM64, Linux/x86-64, and Windows/x86-64. It
+The Smithery universal MCPB contains macOS/ARM64, Linux/x86-64, and Windows/x86-64. It
 is `23,320,553` bytes with SHA-256
-`488031f79c62b3e8fa8f52c77b71f31d0dd3de9e33c16ff4e5548834920dc8da`. Publication and deployment
-identity remain pending until the exact candidate is accepted by Smithery.
+`488031f79c62b3e8fa8f52c77b71f31d0dd3de9e33c16ff4e5548834920dc8da` and was published as
+deployment `2c7b0928-0a9c-4070-a5b2-8428f087b08f`.
 
 Each source release archive matched the target, filename, byte length, and SHA-256 locked in
 `release-lock.json` and the signed public `release.json` before its native MCP executable was
 extracted.
 
-## Validation before publication
+## Validation and publication
 
 - All four generated manifests passed the MCPB `0.3` schema through the pinned official CLI.
 - All four packages passed their generated `SHA256SUMS` verification.
 - The Linux x86-64 ZIP entry retained Unix mode `0755` for `server/atlas-scout`.
 - The bundled Linux x86-64 executable completed MCP `initialize` using protocol `2025-11-25`,
   identified itself as `1.0.0-preview.28`, and returned all 14 tools with object input schemas.
+- The GitHub prerelease contains exactly four MCPBs plus `SHA256SUMS`. A fresh download reproduced
+  every checksum and matched each local immutable candidate.
+- Official Registry [workflow run 31250468857](https://github.com/ZaguanLabs/atlas-scout-mcp/actions/runs/31250468857)
+  validated and published `server.json`. The Preview 28 record is active and marked latest, and
+  every Registry package field and digest matches the committed metadata.
 - The universal Smithery manifest passed the same pinned MCPB validator and remained below the
-  25-MiB upload limit.
-- GitHub prerelease upload, public byte verification, Official Registry publication, and Smithery
-  publication remain pending at this signed-package stage.
+  25-MiB upload limit. Smithery CLI 4.11.1 reproduced its documented HTTP 400 `No values to set`
+  failure, so the exact unchanged bundle was published through the documented release API with the
+  live 14-tool server card. Deployment `2c7b0928-0a9c-4070-a5b2-8428f087b08f` reached `SUCCESS`.
+- The unauthenticated Smithery record now names that deployment in its bundle URL and exposes all
+  14 tools with complete object input schemas.
 - The release assets are not X.509-signed MCPB files. Integrity is enforced by the immutable
   SHA-256 values in `server.json`; the source release separately provides OpenPGP signatures and
   Sigstore provenance. Preview runtime binaries for macOS and Windows remain unsigned as disclosed

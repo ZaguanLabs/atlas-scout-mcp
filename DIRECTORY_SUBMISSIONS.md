@@ -1,13 +1,19 @@
 # Directory submission status
 
-Status recorded on 2026-08-08 for Atlas Scout `1.0.0-preview.28` before directory publication.
+Status recorded on 2026-08-08 for Atlas Scout `1.0.0-preview.28` after directory publication.
 
 | Directory | Status | Evidence |
 |---|---|---|
-| Official MCP Registry | Pending | Exact target-specific MCPBs are built and validated; publication waits for the signed tag, GitHub prerelease, and independent public asset verification. |
-| PulseMCP | Automatic intake pending | The Official MCP Registry publication will remain the primary submission route; no duplicate manual submission is claimed. |
-| Smithery | Pending | The `23,320,553`-byte universal MCPB candidate is built and validated; no Preview 28 deployment is claimed yet. |
-| mcp.so | Submission update pending | Existing free-review issue [`chatmcp/mcpso#3397`](https://github.com/chatmcp/mcpso/issues/3397) will be updated after the Registry and Smithery URLs identify Preview 28. |
+| Official MCP Registry | Published | [`io.github.ZaguanLabs/atlas-scout`](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.ZaguanLabs%2Fatlas-scout/versions/1.0.0-preview.28), published by [workflow run 31250468857](https://github.com/ZaguanLabs/atlas-scout-mcp/actions/runs/31250468857); active and marked latest |
+| PulseMCP | Automatic intake pending | A public directory search on 2026-08-08 did not find Atlas Scout. The Official MCP Registry record remains the primary submission route; no duplicate manual submission is claimed during the ingestion window. |
+| Smithery | Published | [`zaguanlabs/atlas-scout`](https://smithery.ai/servers/zaguanlabs/atlas-scout), deployment `2c7b0928-0a9c-4070-a5b2-8428f087b08f`; 14 complete tool schemas verified publicly |
+| mcp.so | Submission updated; free review pending | Existing issue [`chatmcp/mcpso#3397`](https://github.com/chatmcp/mcpso/issues/3397) was updated to Preview 28 on 2026-08-08; it remains open. |
+
+## PulseMCP follow-up
+
+Do not create a duplicate manual submission during the documented ingestion window. If Atlas Scout
+remains absent after one complete registry-ingestion cycle, use the maintained PulseMCP submission
+route and include the exact Official Registry record above.
 
 ## Smithery artifact scope
 
