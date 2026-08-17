@@ -1,13 +1,13 @@
 # Directory submission status
 
-Status prepared on 2026-08-17 for Atlas Scout `1.0.0-preview.29` before directory publication.
+Status verified on 2026-08-17 for Atlas Scout `1.0.0-preview.29` after directory publication.
 
 | Directory | Status | Evidence |
 |---|---|---|
-| Official MCP Registry | Pending | Publish only after the signed tag, GitHub prerelease, and fresh public asset verification. |
+| Official MCP Registry | Published | Preview 29 is `active` and `isLatest: true`; workflow [`32059454803`](https://github.com/ZaguanLabs/atlas-scout-mcp/actions/runs/32059454803) and all four package hashes were verified. |
 | PulseMCP | Automatic intake pending | The Official MCP Registry record remains the primary submission route; do not claim ingestion before it is visible. |
-| Smithery | Pending | The validated universal MCPB is frozen at SHA-256 `043a439c59cd52b3dda3a29c263fb9694c3b229fdbfcf1302b7564963c989415`. |
-| mcp.so | Existing submission awaiting update | Update [`chatmcp/mcpso#3397`](https://github.com/chatmcp/mcpso/issues/3397) after the public GitHub, Registry, and Smithery URLs resolve. |
+| Smithery | Published | Deployment `b9661f31-f732-495f-b175-d467d8e21b36` is `SUCCESS`; a fresh public bundle download matched SHA-256 `043a439c59cd52b3dda3a29c263fb9694c3b229fdbfcf1302b7564963c989415`. |
+| mcp.so | Submission updated | [`chatmcp/mcpso#3397`](https://github.com/chatmcp/mcpso/issues/3397) names Preview 29 and links the verified public records. |
 
 ## PulseMCP follow-up
 

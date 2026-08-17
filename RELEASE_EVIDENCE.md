@@ -9,9 +9,11 @@
 
 **MCPB CLI:** `@anthropic-ai/mcpb@2.1.2`
 
-**GitHub MCPB release:** pending signed tag and public asset verification
+**GitHub MCPB release:**
+[`v1.0.0-preview.29`](https://github.com/ZaguanLabs/atlas-scout-mcp/releases/tag/v1.0.0-preview.29)
 
-**Official MCP Registry record:** pending GitHub release verification
+**Official MCP Registry record:**
+[`io.github.ZaguanLabs/atlas-scout@1.0.0-preview.29`](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.ZaguanLabs%2Fatlas-scout/versions/1.0.0-preview.29)
 
 ## Immutable package candidates
 
@@ -40,8 +42,21 @@ extracted.
   identified itself as `1.0.0-preview.29`, and returned all 14 tools with object input schemas.
 - The universal Smithery manifest passed the same pinned MCPB validator and remained below the
   25-MiB upload limit.
-- GitHub prerelease creation, fresh public asset verification, Official Registry publication, and
-  Smithery publication remain pending until the signed repository tag is available.
+- The signed tag resolves to release commit
+  `c2ca8a845acc8b8a669feb7fb310c4e132cc4a9c`; its annotated tag object is
+  `e9fa39725141fb946d91034aa247a3c0e7981e86`.
+- GitHub published exactly four target-specific MCPB assets plus `SHA256SUMS`. A fresh download
+  reproduced every immutable package digest in this document and passed the downloaded checksum
+  file.
+- [Official MCP Registry workflow `32059454803`](https://github.com/ZaguanLabs/atlas-scout-mcp/actions/runs/32059454803)
+  completed successfully from release commit `c2ca8a845acc8b8a669feb7fb310c4e132cc4a9c`.
+  The production Registry API reports Preview 29 as `active` and `isLatest: true`; all four
+  published package URLs and SHA-256 values match `server.json`.
+- Smithery deployment `b9661f31-f732-495f-b175-d467d8e21b36` completed with status `SUCCESS`.
+  Its public record exposes all 14 tools, and downloading its latest bundle reproduced SHA-256
+  `043a439c59cd52b3dda3a29c263fb9694c3b229fdbfcf1302b7564963c989415`.
+- The existing [mcp.so submission](https://github.com/chatmcp/mcpso/issues/3397) now names Preview
+  29 and links the verified GitHub, Official Registry, and Smithery records.
 - The release assets are not X.509-signed MCPB files. Integrity is enforced by the immutable
   SHA-256 values in `server.json`; the source release separately provides OpenPGP signatures and
   Sigstore provenance. Preview runtime binaries for macOS and Windows remain unsigned as disclosed
