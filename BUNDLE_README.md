@@ -1,6 +1,6 @@
 # Atlas Scout MCP Bundle
 
-This bundle contains the Atlas Scout Preview 28 native MCP server for one
+This bundle contains the Atlas Scout Preview 29 native MCP server for one
 operating-system and CPU target. The host starts it as:
 
 ```text

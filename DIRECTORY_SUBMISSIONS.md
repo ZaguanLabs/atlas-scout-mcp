@@ -1,19 +1,19 @@
 # Directory submission status
 
-Status recorded on 2026-08-08 for Atlas Scout `1.0.0-preview.28` after directory publication.
+Status prepared on 2026-08-17 for Atlas Scout `1.0.0-preview.29` before directory publication.
 
 | Directory | Status | Evidence |
 |---|---|---|
-| Official MCP Registry | Published | [`io.github.ZaguanLabs/atlas-scout`](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.ZaguanLabs%2Fatlas-scout/versions/1.0.0-preview.28), published by [workflow run 31250468857](https://github.com/ZaguanLabs/atlas-scout-mcp/actions/runs/31250468857); active and marked latest |
-| PulseMCP | Automatic intake pending | A public directory search on 2026-08-08 did not find Atlas Scout. The Official MCP Registry record remains the primary submission route; no duplicate manual submission is claimed during the ingestion window. |
-| Smithery | Published | [`zaguanlabs/atlas-scout`](https://smithery.ai/servers/zaguanlabs/atlas-scout), deployment `2c7b0928-0a9c-4070-a5b2-8428f087b08f`; 14 complete tool schemas verified publicly |
-| mcp.so | Submission updated; free review pending | Existing issue [`chatmcp/mcpso#3397`](https://github.com/chatmcp/mcpso/issues/3397) was updated to Preview 28 on 2026-08-08; it remains open. |
+| Official MCP Registry | Pending | Publish only after the signed tag, GitHub prerelease, and fresh public asset verification. |
+| PulseMCP | Automatic intake pending | The Official MCP Registry record remains the primary submission route; do not claim ingestion before it is visible. |
+| Smithery | Pending | The validated universal MCPB is frozen at SHA-256 `043a439c59cd52b3dda3a29c263fb9694c3b229fdbfcf1302b7564963c989415`. |
+| mcp.so | Existing submission awaiting update | Update [`chatmcp/mcpso#3397`](https://github.com/chatmcp/mcpso/issues/3397) after the public GitHub, Registry, and Smithery URLs resolve. |
 
 ## PulseMCP follow-up
 
 Do not create a duplicate manual submission during the documented ingestion window. If Atlas Scout
 remains absent after one complete registry-ingestion cycle, use the maintained PulseMCP submission
-route and include the exact Official Registry record above.
+route and include the exact Official MCP Registry record.
 
 ## Smithery artifact scope
 
@@ -28,4 +28,4 @@ Linux ARM64 remains fully available from the Official MCP Registry and GitHub re
 target-specific MCPB package. The Smithery listing and bundle manifest disclose this limitation.
 
 The Smithery bundle requires Node.js 18 or newer only for its small platform launcher. Atlas Scout
-itself remains one of the original, verified native executables from the signed Preview 28 release.
+itself remains one of the original, verified native executables from the signed Preview 29 release.
