@@ -1,6 +1,6 @@
 # Bit Lantern Preview 30 publication record
 
-Status: native release is public and independently verified; the package candidates below are qualified and frozen. GitHub asset, Registry, and Smithery publication follows the signed packaging tag.
+Status verified 2026-10-26: native release, all four GitHub MCPBs, and Official MCP Registry Preview 30 are public and verified. Smithery rejected the new upload because server updates have been removed; its existing Preview 29 listing is unchanged.
 
 - Runtime: `1.0.0-preview.30`, native commit `cf1e0207ca530aa32bfe1273f5f4f2a1758922c3`.
 - Signed native manifest SHA-256: `5b649e154c044a8f8a855b5e0f0d63f28bd330d7537179d1db3d013823f146cb`.
@@ -15,6 +15,22 @@ Status: native release is public and independently verified; the package candida
 | `x86_64-pc-windows-msvc` | 9,528,339 | `24aed5d17067302b9b1673f5d7cfeafd5cedaba7ca0c8d01d462f46770e1033d` | `5c6594ed83a14b488c68a2c5daaae3675de5347a1b5410414a5e827e41a02765` |
 | `x86_64-unknown-linux-gnu` | 10,665,679 | `714fbb21e589e40484093236b740d03c14c81bd4824563b3b034ace23c3678bd` | `9931347ef4a2d0215e701bd5245a28b0e32a3fb12928a9cb86682e1c1c780dee` |
 
+## GitHub and Official Registry publication
+
+- Packaging commit: `c7c488c3b9b61d9afd4dec258670bc9e930c7eeb`.
+- Signed tag: `v1.0.0-preview.30`, verified against release signing subkey
+  `A71547936C8EFA5ED99A2114BBE567EB442CC1D9` and primary
+  `CA35C410D8C7FE0485046A66704C70AA814F6D2E`.
+- [GitHub prerelease](https://github.com/ZaguanLabs/atlas-scout-mcp/releases/tag/v1.0.0-preview.30)
+  contains exactly the four MCPBs below plus `SHA256SUMS`. Fresh independent downloads matched
+  every frozen size and SHA-256; published asset digests agree.
+- [Registry publication run 40331290757](https://github.com/ZaguanLabs/atlas-scout-mcp/actions/runs/40331290757)
+  succeeded on the packaging commit. Pinned publisher validation passed before dispatch.
+- [Exact Registry version](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.ZaguanLabs%2Fatlas-scout/versions/1.0.0-preview.30)
+  reports `active` and `isLatest: true`, published `2026-10-26T13:31:31.039423Z`.
+  All four package objects exactly match the committed `server.json`, including URLs, version,
+  SHA-256, and stdio transport. The signed native manifest digest also matches.
+
 ## Smithery universal candidate
 
 - Bytes: `20,805,441`; SHA-256: `7423feb8d39c411b530500245d52862049a7583be3fd8110d95ca8d5e714cb49`.
@@ -25,7 +41,29 @@ Status: native release is public and independently verified; the package candida
 - All three decoded payloads matched their verified target-specific staging bytes. The real Linux launcher passed version, MCP initialize, six complete Free tool schemas, and clean shutdown.
 - Every target-specific bundle passed manifest validation and embedded-byte verification. The native archives inherit all four native CI build/smoke lanes; macOS and Windows bundles were not launched on the packaging workstation.
 
-The public default card uses six unactivated Free tools. Licensed Pro catalog expansion is separate. macOS and Windows remain unsigned technical previews.
+The prepared Preview 30 card uses six unactivated Free tools with full input schemas, captured
+from the actual released binary. Licensed Pro catalog expansion is separate. The existing public
+Smithery card still has the prior fourteen-tool catalog; it has **not** been updated.
+macOS and Windows remain unsigned technical previews.
+
+The authenticated documented upload on 2026-10-26 returned HTTP 403:
+`Updating servers has been removed. Contact support@smithery.ai.` No deployment ID was issued,
+no metadata update was attempted after rejection, and an unauthenticated read confirmed the old
+Preview 29 deployment `b9661f31-f732-495f-b175-d467d8e21b36` remains unchanged. The live API
+behavior disagrees with its still-published upload documentation. Do not retry unchanged uploads
+or create a duplicate server. The publisher must resolve update access with Smithery, then upload
+the same frozen candidate and verify its public download and six-tool card. No support message
+was sent by this release run.
+
+## Other directory states
+
+- Existing [MCP.so issue 3397](https://github.com/chatmcp/mcpso/issues/3397) was updated and its
+  full body read back at `2026-10-26T13:39:05Z`; state remains `OPEN` (review pending).
+- [PulseMCP](https://www.pulsemcp.com/submit) returned HTTP 200 on 2026-10-26 and still pauses
+  submissions and listing changes, with no reopening date (notice updated 2026-09-03). Preview 30
+  ingestion is not confirmed. Keep the Official Registry identity; do not create a duplicate
+  submission or invent an ingestion deadline. Recheck when the service resumes.
+
 
 ## Previous release record
 

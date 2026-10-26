@@ -1,11 +1,28 @@
 # Bit Lantern Preview 30 publication record
 
-Status: native Preview 30 is public; qualified MCPB assets are frozen. Registry, Smithery, and directory updates follow publication.
-Version: `1.0.0-preview.30`
+Verified on 2026-10-26 for `1.0.0-preview.30`.
 
 The existing Official Registry identity `io.github.ZaguanLabs/atlas-scout`, Smithery identity
 `zaguanlabs/atlas-scout`, GitHub repository, and MCP.so submission remain stable through the
-rebrand. Display names and the new package/runtime identity use Bit Lantern.
+rebrand. Display names and new package/runtime identity use Bit Lantern.
+
+| Directory | Observed status | Evidence |
+|---|---|---|
+| Official MCP Registry | Published | [Preview 30](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.ZaguanLabs%2Fatlas-scout/versions/1.0.0-preview.30) is `active` and latest. [Run 40331290757](https://github.com/ZaguanLabs/atlas-scout-mcp/actions/runs/40331290757) succeeded; all four public package hashes match. |
+| Smithery | Blocked by service | Authenticated upload returned HTTP 403: `Updating servers has been removed. Contact support@smithery.ai.` No deployment accepted; existing Preview 29 listing and fourteen-tool card remain unchanged. |
+| MCP.so | Submission updated; review pending | [Existing issue 3397](https://github.com/chatmcp/mcpso/issues/3397) names Preview 30, correct six Free/eight additional Pro tools, and verified public links. Body verified; state `OPEN`. |
+| PulseMCP | Ingestion not confirmed; service paused | [Submission page](https://www.pulsemcp.com/submit) pauses new submissions and listing changes with no reopening date. Official Registry remains the intake route. |
+
+The four native-target MCPBs are available through the [GitHub prerelease](https://github.com/ZaguanLabs/atlas-scout-mcp/releases/tag/v1.0.0-preview.30)
+and Official Registry. The frozen Smithery universal bundle is 20,805,441 bytes, SHA-256
+`7423feb8d39c411b530500245d52862049a7583be3fd8110d95ca8d5e714cb49`.
+It contains unchanged native macOS ARM64, Linux x86-64, and Windows x86-64 executables, requires
+Node.js 18+ and a writable temporary directory, and uses verified Brotli decoding. Linux ARM64
+is available separately. This bundle is prepared but **not published to Smithery**.
+
+Follow-up owner: Zaguán Labs publisher. As of 2026-10-26, resolve Smithery update access with
+support before retrying; recheck PulseMCP when intake resumes and MCP.so after reviewer action.
+No support email, duplicate server, or duplicate submission was created.
 
 ## Previous release record
 

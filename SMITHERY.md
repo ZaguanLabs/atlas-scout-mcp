@@ -1,5 +1,11 @@
 # Smithery publishing notes
 
+**2026-10-26 service block:** the documented upload returned HTTP 403 with
+`Updating servers has been removed. Contact support@smithery.ai.` No Preview 30
+deployment was accepted. Preserve the frozen bundle and existing server; resolve
+update access with Smithery before using the conditional procedure below. The
+public listing remains on Preview 29.
+
 Build and validate the Smithery-specific MCPB artifact with:
 
 ```bash
