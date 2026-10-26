@@ -35,10 +35,10 @@ while IFS= read -r artifact; do
   expected_sha256="$(jq -er '.sha256' <<<"${artifact}")"
   binary="$(jq -er '.binary' <<<"${artifact}")"
   archive="${downloads_dir}/${filename}"
-  source_root="${downloads_dir}/atlas-scout-${version}-${target}"
+  source_root="${downloads_dir}/bitlantern-${version}-${target}"
   stage="${staging_dir}/${target}"
-  output="${packages_dir}/atlas-scout-mcp-${version}-${target}.mcpb"
-  source_url="https://download.atlasscout.dev/preview/${version}/${filename}"
+  output="${packages_dir}/bitlantern-mcp-${version}-${target}.mcpb"
+  source_url="https://download.atlasscout.dev/bitlantern/preview/${version}/${filename}"
 
   jq -e \
     --arg target "${target}" \

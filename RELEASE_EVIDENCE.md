@@ -1,3 +1,34 @@
+# Bit Lantern Preview 30 publication record
+
+Status: native release is public and independently verified; the package candidates below are qualified and frozen. GitHub asset, Registry, and Smithery publication follows the signed packaging tag.
+
+- Runtime: `1.0.0-preview.30`, native commit `cf1e0207ca530aa32bfe1273f5f4f2a1758922c3`.
+- Signed native manifest SHA-256: `5b649e154c044a8f8a855b5e0f0d63f28bd330d7537179d1db3d013823f146cb`.
+- [Native manifest](https://download.atlasscout.dev/bitlantern/preview/1.0.0-preview.30/release.json).
+- MCPB CLI: `@anthropic-ai/mcpb@2.1.2`; Registry publisher 1.8.0, pinned and SHA-256 verified.
+- Registry identity remains `io.github.ZaguanLabs/atlas-scout`; Smithery remains `zaguanlabs/atlas-scout`.
+
+| Target | MCPB bytes | MCPB SHA-256 | Native executable SHA-256 |
+|---|---:|---|---|
+| `aarch64-apple-darwin` | 8,879,713 | `f0cdc48b7df43bf85a70be64f2a20addacae7df9514bd3f709c1a7a21182ba62` | `bdce8df89a4c1d99e29876e7d69b9bde7c101987e7c0769655b3da6da14e40b1` |
+| `aarch64-unknown-linux-gnu` | 9,980,554 | `7f53579a884dd2b20ed111e8c6cbd836bde959222f334070de16144da679a3f2` | `7cdaecdc65da9466bbedd05e6ab0a78ade42ba65e7fc457855531b3bfd3466c3` |
+| `x86_64-pc-windows-msvc` | 9,528,339 | `24aed5d17067302b9b1673f5d7cfeafd5cedaba7ca0c8d01d462f46770e1033d` | `5c6594ed83a14b488c68a2c5daaae3675de5347a1b5410414a5e827e41a02765` |
+| `x86_64-unknown-linux-gnu` | 10,665,679 | `714fbb21e589e40484093236b740d03c14c81bd4824563b3b034ace23c3678bd` | `9931347ef4a2d0215e701bd5245a28b0e32a3fb12928a9cb86682e1c1c780dee` |
+
+## Smithery universal candidate
+
+- Bytes: `20,805,441`; SHA-256: `7423feb8d39c411b530500245d52862049a7583be3fd8110d95ca8d5e714cb49`.
+- Targets: macOS ARM64, Linux x86-64, Windows x86-64. Linux ARM64 remains a separate MCPB.
+- Node.js 18+ and a writable temporary directory are required. Brotli decoding preserves the exact native executable bytes; the launcher verifies length/hash before execution and cleans up on exit.
+- The initial raw universal bundle was 28,872,951 bytes and failed the 25-MiB size requirement. It was never uploaded. The final compressed candidate is below that limit and no native executable was stripped or rebuilt.
+- Four launcher tests passed: exact execution/argument forwarding/cleanup, same-length tampering rejection, declared-size overflow rejection, and malformed compressed-data rejection.
+- All three decoded payloads matched their verified target-specific staging bytes. The real Linux launcher passed version, MCP initialize, six complete Free tool schemas, and clean shutdown.
+- Every target-specific bundle passed manifest validation and embedded-byte verification. The native archives inherit all four native CI build/smoke lanes; macOS and Windows bundles were not launched on the packaging workstation.
+
+The public default card uses six unactivated Free tools. Licensed Pro catalog expansion is separate. macOS and Windows remain unsigned technical previews.
+
+## Previous release record
+
 # Atlas Scout Preview 29 MCPB release evidence
 
 **Runtime:** `1.0.0-preview.29`

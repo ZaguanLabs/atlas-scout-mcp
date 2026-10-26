@@ -1,6 +1,6 @@
 # Publishing to the official MCP Registry
 
-Atlas Scout uses GitHub OIDC from this public `ZaguanLabs` repository to prove
+Bit Lantern uses GitHub OIDC from this public `ZaguanLabs` repository to prove
 ownership of the `io.github.ZaguanLabs/*` Registry namespace. The workflow has
 no long-lived publishing secret and receives only `contents: read` and
 `id-token: write` permissions.

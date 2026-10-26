@@ -1,3 +1,14 @@
+# Bit Lantern Preview 30 publication record
+
+Status: native Preview 30 is public; qualified MCPB assets are frozen. Registry, Smithery, and directory updates follow publication.
+Version: `1.0.0-preview.30`
+
+The existing Official Registry identity `io.github.ZaguanLabs/atlas-scout`, Smithery identity
+`zaguanlabs/atlas-scout`, GitHub repository, and MCP.so submission remain stable through the
+rebrand. Display names and the new package/runtime identity use Bit Lantern.
+
+## Previous release record
+
 # Directory submission status
 
 Status verified on 2026-08-17 for Atlas Scout `1.0.0-preview.29` after directory publication.

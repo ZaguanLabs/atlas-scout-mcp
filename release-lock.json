@@ -1,44 +1,44 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.0-preview.29",
-  "tag": "v1.0.0-preview.29",
+  "version": "1.0.0-preview.30",
+  "tag": "v1.0.0-preview.30",
   "releaseManifest": {
-    "url": "https://download.atlasscout.dev/preview/1.0.0-preview.29/release.json",
-    "sha256": "4aaba3a233fbcfa03b366f770922d0ee8ab498d26b5d98614018e06272fb1ca5"
+    "url": "https://download.atlasscout.dev/bitlantern/preview/1.0.0-preview.30/release.json",
+    "sha256": "5b649e154c044a8f8a855b5e0f0d63f28bd330d7537179d1db3d013823f146cb"
   },
   "mcpbCliVersion": "2.1.2",
   "artifacts": [
     {
       "target": "aarch64-apple-darwin",
+      "filename": "bitlantern-1.0.0-preview.30-aarch64-apple-darwin.tar.gz",
+      "bytes": 16688162,
+      "sha256": "26c9585a842649fd32607f0927caedce48ee0ad3b3b60969744e554368c02461",
       "platform": "darwin",
-      "filename": "atlas-scout-1.0.0-preview.29-aarch64-apple-darwin.tar.gz",
-      "bytes": 13285393,
-      "sha256": "7076e10b6bea7df9d9aa89d24bd9b60f5361448e991888a9c4862359d26e0322",
-      "binary": "atlas-scout"
+      "binary": "bitlantern"
     },
     {
       "target": "aarch64-unknown-linux-gnu",
+      "filename": "bitlantern-1.0.0-preview.30-aarch64-unknown-linux-gnu.tar.gz",
+      "bytes": 18876279,
+      "sha256": "dac894c31b5e79d92c2186462b837f2cd10901f9570b663118d6634142ad74f0",
       "platform": "linux",
-      "filename": "atlas-scout-1.0.0-preview.29-aarch64-unknown-linux-gnu.tar.gz",
-      "bytes": 15570307,
-      "sha256": "1ad5f8c4989def7f1310edad9e8494d55484aeb33aebf58dd273391da2de3e8a",
-      "binary": "atlas-scout"
+      "binary": "bitlantern"
     },
     {
       "target": "x86_64-pc-windows-msvc",
+      "filename": "bitlantern-1.0.0-preview.30-x86_64-pc-windows-msvc.zip",
+      "bytes": 17914874,
+      "sha256": "dac66fb9c508aa2a03ec2bc09b39e3fe91a20900b578ef39a8e978fa7113a1dd",
       "platform": "win32",
-      "filename": "atlas-scout-1.0.0-preview.29-x86_64-pc-windows-msvc.zip",
-      "bytes": 14403091,
-      "sha256": "ffc08510d2101194630f5f3790ea0fe63d0adf34e831fcc3f72a4c14c07491fd",
-      "binary": "atlas-scout.exe"
+      "binary": "bitlantern.exe"
     },
     {
       "target": "x86_64-unknown-linux-gnu",
+      "filename": "bitlantern-1.0.0-preview.30-x86_64-unknown-linux-gnu.tar.gz",
+      "bytes": 19995648,
+      "sha256": "46e2651f8c5fd49452afcfe6a8a4988348e5ef898ef69e20013cb0f87224e0cc",
       "platform": "linux",
-      "filename": "atlas-scout-1.0.0-preview.29-x86_64-unknown-linux-gnu.tar.gz",
-      "bytes": 16551566,
-      "sha256": "2b055375449af76bf25d31d77c071246af76c02eba02333e3a00d4496153a75e",
-      "binary": "atlas-scout"
+      "binary": "bitlantern"
     }
   ]
 }

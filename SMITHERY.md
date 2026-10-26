@@ -7,7 +7,17 @@ Build and validate the Smithery-specific MCPB artifact with:
 ```
 
 The output is
-`dist/smithery/atlas-scout-mcp-1.0.0-preview.29-universal.mcpb`.
+`dist/smithery/bitlantern-mcp-1.0.0-preview.30-universal.mcpb`.
+
+The three native executables are Brotli-compressed to fit the 25-MiB limit.
+Node.js 18+ decompresses only the selected target, verifies its exact native
+SHA-256 and byte length, and launches it in a private temporary directory.
+The directory is removed when the process exits. No native bytes are stripped,
+rebuilt, or downloaded at startup. A writable temporary directory is required.
+
+Before the final build, run `node --test smithery/launcher.test.cjs`. After the
+build, compare all three decoded executables with the verified target-specific
+staging copies and exercise the Linux launcher with a real MCP handshake.
 
 ## Why the documented API is used
 
@@ -33,6 +43,10 @@ Its JSON-encoded multipart `payload` has `type` set to `stdio`, `runtime` set to
 objects with `inputSchema` values. The bundle is sent in the multipart `bundle`
 field. Authentication uses `Authorization: Bearer $SMITHERY_API_KEY`; never
 commit or print that value.
+
+Capture the static card in a clean unactivated state. Preview 30 exposes six
+Free tools with complete input schemas. A licensed workstation's fourteen-tool
+Pro catalog must not be published as the default Free catalog.
 
 After publishing, update the server metadata through:
 

@@ -1,11 +1,11 @@
 {
   "$schema": "https://raw.githubusercontent.com/modelcontextprotocol/mcpb/main/schemas/mcpb-manifest-v0.3.schema.json",
   "manifest_version": "0.3",
-  "name": "atlas-scout",
-  "display_name": "Atlas Scout",
-  "version": "1.0.0-preview.29",
+  "name": "bitlantern",
+  "display_name": "Bit Lantern",
+  "version": "1.0.0-preview.30",
   "description": "Local, read-only structural code navigation for AI coding agents",
-  "long_description": "Atlas Scout builds a local SQLite symbol index and provides bounded definitions, source ranges, references, static call relationships, architecture summaries, and edit-impact evidence over stdio MCP. Free exposes permanent lookup tools; an authorized Pro snapshot adds connected-understanding tools.",
+  "long_description": "Bit Lantern builds a local SQLite symbol index and provides bounded definitions, source ranges, references, static call relationships, architecture summaries, and edit-impact evidence over stdio MCP. Free exposes permanent lookup tools; an authorized Pro snapshot adds connected-understanding tools.",
   "author": {
     "name": "Zaguán Labs",
     "email": "support@atlasscout.dev",
@@ -20,9 +20,9 @@
   "support": "https://github.com/ZaguanLabs/atlas-scout-mcp/issues",
   "server": {
     "type": "binary",
-    "entry_point": "server/atlas-scout",
+    "entry_point": "server/bitlantern",
     "mcp_config": {
-      "command": "${__dirname}/server/atlas-scout",
+      "command": "${__dirname}/server/bitlantern",
       "args": [
         "mcp"
       ],
