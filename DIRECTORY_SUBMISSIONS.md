@@ -1,3 +1,7 @@
+# Bit Lantern Preview 31 distribution
+
+The four target-specific bundles are prepared. Public asset verification and Official MCP Registry publication are pending. The Smithery universal bundle is frozen. The existing MCP.so submission remains in review, and PulseMCP currently pauses intake.
+
 # Bit Lantern Preview 30 publication record
 
 Verified on 2026-10-26 for `1.0.0-preview.30`.

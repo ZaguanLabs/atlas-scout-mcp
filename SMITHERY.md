@@ -13,7 +13,7 @@ Build and validate the Smithery-specific MCPB artifact with:
 ```
 
 The output is
-`dist/smithery/bitlantern-mcp-1.0.0-preview.30-universal.mcpb`.
+`dist/smithery/bitlantern-mcp-1.0.0-preview.31-universal.mcpb`.
 
 The three native executables are Brotli-compressed to fit the 25-MiB limit.
 Node.js 18+ decompresses only the selected target, verifies its exact native
@@ -50,7 +50,7 @@ objects with `inputSchema` values. The bundle is sent in the multipart `bundle`
 field. Authentication uses `Authorization: Bearer $SMITHERY_API_KEY`; never
 commit or print that value.
 
-Capture the static card in a clean unactivated state. Preview 30 exposes six
+Capture the static card in a clean unactivated state. Preview 31 exposes six
 Free tools with complete input schemas. A licensed workstation's fourteen-tool
 Pro catalog must not be published as the default Free catalog.
 

@@ -3,20 +3,20 @@
   "manifest_version": "0.3",
   "name": "bitlantern",
   "display_name": "Bit Lantern",
-  "version": "1.0.0-preview.30",
+  "version": "1.0.0-preview.31",
   "description": "Local, read-only structural code navigation for AI coding agents",
   "long_description": "Bit Lantern builds a local SQLite symbol index and provides bounded definitions, source ranges, references, static call relationships, architecture summaries, and edit-impact evidence over stdio MCP. Free exposes permanent lookup tools; an authorized Pro snapshot adds connected-understanding tools.",
   "author": {
     "name": "Zaguán Labs",
-    "email": "support@atlasscout.dev",
-    "url": "https://atlasscout.dev"
+    "email": "support@zaguanai.com",
+    "url": "https://bit-lantern.dev"
   },
   "repository": {
     "type": "git",
     "url": "https://github.com/ZaguanLabs/atlas-scout-mcp"
   },
-  "homepage": "https://atlasscout.dev",
-  "documentation": "https://atlasscout.dev/docs",
+  "homepage": "https://bit-lantern.dev",
+  "documentation": "https://bit-lantern.dev/docs",
   "support": "https://github.com/ZaguanLabs/atlas-scout-mcp/issues",
   "server": {
     "type": "binary",
@@ -54,7 +54,7 @@
   ],
   "license": "Proprietary",
   "privacy_policies": [
-    "https://atlasscout.dev/legal/privacy"
+    "https://bit-lantern.dev/legal/privacy"
   ],
   "compatibility": {
     "platforms": [

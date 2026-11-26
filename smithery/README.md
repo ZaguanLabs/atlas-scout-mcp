@@ -1,6 +1,6 @@
 # Bit Lantern universal MCP bundle
 
-This bundle provides the verified Preview 30 native runtime for macOS ARM64,
+This bundle provides the verified Preview 31 native runtime for macOS ARM64,
 Linux x86-64, and Windows x86-64. It requires Node.js 18 or newer and a writable
 temporary directory. Linux ARM64 is available as a target-specific MCPB.
 
@@ -16,4 +16,4 @@ The runtime is proprietary and governed by the included EULA and LICENSE.
 macOS and Windows preview binaries are not platform-signed; do not weaken OS
 or organization security controls to run them.
 
-Documentation: <https://atlasscout.dev/docs>
+Documentation: <https://bit-lantern.dev/docs>

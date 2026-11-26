@@ -19,7 +19,7 @@ asset matching your operating system and CPU architecture. Each bundle starts:
 bitlantern mcp
 ```
 
-The current Preview 30 target matrix is:
+The current Preview 31 target matrix is:
 
 | Target | Minimum platform |
 |---|---|
@@ -29,12 +29,12 @@ The current Preview 30 target matrix is:
 | `x86_64-pc-windows-msvc` | 64-bit Windows 11 25H2+ on x86-64 |
 
 Preview binaries for macOS and Windows are not yet platform-signed. Review the
-[installation and platform-safety documentation](https://atlasscout.dev/docs)
+[installation and platform-safety documentation](https://bit-lantern.dev/docs)
 and do not weaken operating-system or organization security controls.
 
 ## Reproduce the MCPB artifacts
 
-The build is locked to Bit Lantern `1.0.0-preview.30`, the exact signed public
+The build is locked to Bit Lantern `1.0.0-preview.31`, the exact signed public
 release-manifest digest, all four source-archive digests and byte lengths, and
 `@anthropic-ai/mcpb` `2.1.2`.
 
@@ -45,7 +45,7 @@ Requirements: Bash, curl, jq, Node.js/npm, sha256sum, tar, and unzip.
 (cd dist/packages && sha256sum --check SHA256SUMS)
 ```
 
-The script downloads only immutable Preview 30 release objects from
+The script downloads only immutable Preview 31 release objects from
 `download.atlasscout.dev`, verifies them before extraction, and packages one
 native target per `.mcpb` file. Generated artifacts remain under `dist/` and
 are not committed to Git.
@@ -77,7 +77,7 @@ clients are recorded in `server.json` and `RELEASE_EVIDENCE.md`.
 
 The source archives additionally provide OpenPGP signatures, Sigstore bundles,
 SPDX SBOMs, and aggregate checksums through the [signed public release
-manifest](https://download.atlasscout.dev/bitlantern/preview/1.0.0-preview.30/release.json).
+manifest](https://download.atlasscout.dev/bitlantern/preview/1.0.0-preview.31/release.json).
 
 ## Licensing boundary
 
@@ -97,6 +97,6 @@ queries, tool calls, editor state, Git remotes, index metrics, or source code to
 the Bit Lantern licensing service. Navigation results are sent to the coding
 agent the user connects.
 
-- Product documentation: <https://atlasscout.dev/docs>
-- Privacy policy: <https://atlasscout.dev/legal/privacy>
-- Support and security: <support@atlasscout.dev>
+- Product documentation: <https://bit-lantern.dev/docs>
+- Privacy policy: <https://bit-lantern.dev/legal/privacy>
+- Support and security: <support@zaguanai.com>

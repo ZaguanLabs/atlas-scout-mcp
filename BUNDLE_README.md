@@ -1,6 +1,6 @@
 # Bit Lantern MCP Bundle
 
-This bundle contains the Bit Lantern Preview 30 native MCP server for one
+This bundle contains the Bit Lantern Preview 31 native MCP server for one
 operating-system and CPU target. The host starts it as:
 
 ```text
@@ -16,8 +16,8 @@ included `EULA.md` and `LICENSE`. Preview binaries for macOS and Windows are
 not yet platform-signed; do not weaken operating-system or organization
 security controls to run them.
 
-Documentation: <https://atlasscout.dev/docs>
+Documentation: <https://bit-lantern.dev/docs>
 
-Privacy policy: <https://atlasscout.dev/legal/privacy>
+Privacy policy: <https://bit-lantern.dev/legal/privacy>
 
-Support: <support@atlasscout.dev>
+Support: <support@zaguanai.com>

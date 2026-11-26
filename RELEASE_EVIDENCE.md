@@ -1,3 +1,16 @@
+# Bit Lantern Preview 31 MCPB evidence
+
+The build used the four verified native archives from the [signed manifest](https://download.atlasscout.dev/bitlantern/preview/1.0.0-preview.31/release.json), SHA-256 `466f1e027de3d192dc2cc23ceb65604999351daf58e34be9a6fe45f0a5636f65`. Each package passed manifest validation. Its executable and legal materials matched the corresponding native archive byte for byte.
+
+| Target | Package bytes | Package SHA-256 | Executable SHA-256 |
+|---|---:|---|---|
+| `aarch64-apple-darwin` | 8,891,787 | `cc71275648644cfb59c117bfffcca055fc2d657ebb6d317cca526b52d22eadec` | `67e8e7115b66504c6ffac3727c51f9dfb25e100324ca870fdad3c76ac65bea79` |
+| `aarch64-unknown-linux-gnu` | 9,983,292 | `3ab96efa287308db069e7c9b22cd1e377296b015cf48c385dd8553b710d7627c` | `fde0f9b1bc21b9dd8862012b90481ae3f8c7a98163b4e3f08c430c1890e4fc77` |
+| `x86_64-pc-windows-msvc` | 9,521,748 | `c34948a2d7abdaf68cb33611824f3524406878d8e569d9014ecc558b5c566a08` | `d1516e65426cadd7d9bf064a9b349edab7e3a9cea3395355e3a4016cc9e1d045` |
+| `x86_64-unknown-linux-gnu` | 10,664,619 | `1c9346b1a4be8676e1ebbd95441ade6ec982ab50ba6977b2aab7f180ff4b6280` | `854e96ab669f81b4f4decb50ea558c0bc595dc5a79fa8bd51c03be89dec94b09` |
+
+The universal Smithery candidate is 20,850,682 bytes with SHA-256 `4482177a7409056dfcdab47fe9ec08405c7700bcf1b7cb7d0803ff5b4cedbefb`. All three Brotli payloads decoded to the verified native bytes. Four launcher tests passed. The Linux x86-64 launcher and target-specific executable both reported Preview 31.
+
 # Bit Lantern Preview 30 publication record
 
 Status verified 2026-10-26: native release, all four GitHub MCPBs, and Official MCP Registry Preview 30 are public and verified. Smithery rejected the new upload because server updates have been removed; its existing Preview 29 listing is unchanged.
