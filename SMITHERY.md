@@ -1,5 +1,7 @@
 # Smithery publishing notes
 
+**2026-11-26.** The authenticated Preview 31 upload returned HTTP 403 with `Missing required permission: servers:write`. The public listing still serves Preview 29. The four Preview 31 target bundles are available through GitHub and the Official MCP Registry.
+
 **2026-10-26 service block:** the documented upload returned HTTP 403 with
 `Updating servers has been removed. Contact support@smithery.ai.` No Preview 30
 deployment was accepted. Preserve the frozen bundle and existing server; resolve

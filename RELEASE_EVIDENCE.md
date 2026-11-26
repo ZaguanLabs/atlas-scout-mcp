@@ -11,6 +11,8 @@ The build used the four verified native archives from the [signed manifest](http
 
 The universal Smithery candidate is 20,850,682 bytes with SHA-256 `4482177a7409056dfcdab47fe9ec08405c7700bcf1b7cb7d0803ff5b4cedbefb`. All three Brotli payloads decoded to the verified native bytes. Four launcher tests passed. The Linux x86-64 launcher and target-specific executable both reported Preview 31.
 
+Public verification passed for the GitHub assets and the Official MCP Registry record. [Publication details](DIRECTORY_SUBMISSIONS.md)
+
 # Bit Lantern Preview 30 publication record
 
 Status verified 2026-10-26: native release, all four GitHub MCPBs, and Official MCP Registry Preview 30 are public and verified. Smithery rejected the new upload because server updates have been removed; its existing Preview 29 listing is unchanged.

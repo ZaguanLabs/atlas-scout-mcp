@@ -1,6 +1,10 @@
 # Bit Lantern Preview 31 distribution
 
-The four target-specific bundles are prepared. Public asset verification and Official MCP Registry publication are pending. The Smithery universal bundle is frozen. The existing MCP.so submission remains in review, and PulseMCP currently pauses intake.
+The [GitHub prerelease](https://github.com/ZaguanLabs/atlas-scout-mcp/releases/tag/v1.0.0-preview.31) contains the four target-specific bundles and SHA256SUMS. A fresh download matched all four package hashes. The [Official MCP Registry version](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.ZaguanLabs%2Fatlas-scout/versions/1.0.0-preview.31) reports active and latest, and its four package URLs, versions, transports and SHA-256 values match server.json. [Registry workflow](https://github.com/ZaguanLabs/atlas-scout-mcp/actions/runs/45891071972)
+
+The [existing MCP.so submission](https://github.com/chatmcp/mcpso/issues/3397) was updated on 2026-11-26T20:27:43Z and is open for review. [PulseMCP](https://www.pulsemcp.com/submit) continues to pause changes. A directory search returned zero Bit Lantern servers on 2026-11-26.
+
+The [Smithery listing](https://smithery.ai/servers/zaguanlabs/atlas-scout) still serves the prior Preview 29 deployment with fourteen tools. The publisher endpoint previously rejected updates. The Preview 31 universal bundle is prepared locally. Zaguán Labs owns follow-up with the directory.
 
 # Bit Lantern Preview 30 publication record
 
