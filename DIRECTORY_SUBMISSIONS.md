@@ -1,8 +1,13 @@
 # Bit Lantern Preview 32 distribution
 
 The [GitHub prerelease](https://github.com/ZaguanLabs/atlas-scout-mcp/releases/tag/v1.0.0-preview.32)
-contains the four target-specific bundles once the release assets are uploaded. Registry publication
-follows independent download verification of those assets.
+contains four target-specific bundles. A fresh download matched the published checksums.
+The [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.ZaguanLabs%2Fatlas-scout/versions/1.0.0-preview.32)
+reports active and latest, with all four package URLs, transports, versions, and hashes verified.
+
+The Smithery bundle passed validation and is available for a publisher with server write access.
+The Preview 31 upload reported missing `servers:write` permission. This release published through
+GitHub and the Official MCP Registry.
 
 ---
 

@@ -13,7 +13,13 @@ with complete input schemas.
 | `x86_64-pc-windows-msvc` | 10,143,181 | `ad55053a7e630b7416aa7f8ea0fc60c6f08b55fbbe0853af42bc4546fc065d0f` |
 | `x86_64-unknown-linux-gnu` | 9,506,932 | `22d90802516497793b0d00f74bacd161ca4b041c028d6b3eb760321b4f21d359` |
 
-The packages are available from the [GitHub prerelease](https://github.com/ZaguanLabs/atlas-scout-mcp/releases/tag/v1.0.0-preview.32) once release assets are uploaded.
+The packages are available from the [GitHub prerelease](https://github.com/ZaguanLabs/atlas-scout-mcp/releases/tag/v1.0.0-preview.32).
+
+A fresh download from GitHub matched all four package hashes. The [Official MCP Registry version](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.ZaguanLabs%2Fatlas-scout/versions/1.0.0-preview.32)
+reports active and latest with the same four package records. [Registry publish run](https://github.com/ZaguanLabs/atlas-scout-mcp/actions/runs/46726208819)
+
+The Smithery universal bundle is 20,977,834 bytes with SHA-256 `d7765334dce6ff9713b809f4a106d693630540a54f9a54e6fc17c4b281452a16`.
+All four launcher tests passed and the Linux launcher reported Preview 32.
 
 ---
 
