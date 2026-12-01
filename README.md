@@ -19,7 +19,7 @@ asset matching your operating system and CPU architecture. Each bundle starts:
 bitlantern mcp
 ```
 
-The current Preview 31 target matrix is:
+The current Preview 32 target matrix is:
 
 | Target | Minimum platform |
 |---|---|
@@ -34,7 +34,7 @@ and do not weaken operating-system or organization security controls.
 
 ## Reproduce the MCPB artifacts
 
-The build is locked to Bit Lantern `1.0.0-preview.31`, the exact signed public
+The build is locked to Bit Lantern `1.0.0-preview.32`, the exact signed public
 release-manifest digest, all four source-archive digests and byte lengths, and
 `@anthropic-ai/mcpb` `2.1.2`.
 
@@ -45,7 +45,7 @@ Requirements: Bash, curl, jq, Node.js/npm, sha256sum, tar, and unzip.
 (cd dist/packages && sha256sum --check SHA256SUMS)
 ```
 
-The script downloads only immutable Preview 31 release objects from
+The script downloads only immutable Preview 32 release objects from
 `download.atlasscout.dev`, verifies them before extraction, and packages one
 native target per `.mcpb` file. Generated artifacts remain under `dist/` and
 are not committed to Git.
@@ -77,7 +77,7 @@ clients are recorded in `server.json` and `RELEASE_EVIDENCE.md`.
 
 The source archives additionally provide OpenPGP signatures, Sigstore bundles,
 SPDX SBOMs, and aggregate checksums through the [signed public release
-manifest](https://download.atlasscout.dev/bitlantern/preview/1.0.0-preview.31/release.json).
+manifest](https://download.atlasscout.dev/bitlantern/preview/1.0.0-preview.32/release.json).
 
 ## Licensing boundary
 
@@ -96,6 +96,9 @@ Bit Lantern indexes locally. It does not transmit repository paths, symbols,
 queries, tool calls, editor state, Git remotes, index metrics, or source code to
 the Bit Lantern licensing service. Navigation results are sent to the coding
 agent the user connects.
+
+Bit Lantern checks the signed preview channel in the background. Set
+`BITLANTERN_UPDATE_CHECK=0` in the MCP server environment to disable update checks and notices.
 
 - Product documentation: <https://bit-lantern.dev/docs>
 - Privacy policy: <https://bit-lantern.dev/legal/privacy>

@@ -1,3 +1,22 @@
+# Bit Lantern Preview 32 MCPB evidence
+
+The four bundles use the exact native archives verified against the [signed release manifest](https://download.atlasscout.dev/bitlantern/preview/1.0.0-preview.32/release.json).
+Its SHA-256 is `fd2cd86d00ba8ed97cc74b9a1a7a584e8bc34fc3dfbe758f841779d77872c0a6`.
+The packages passed MCPB manifest validation. Each packaged executable and approved legal document
+matched the verified native archive. The Linux MCP handshake returned Preview 32 and six Free tools
+with complete input schemas.
+
+| Target | MCPB bytes | MCPB SHA-256 |
+|---|---:|---|
+| `aarch64-apple-darwin` | 9,453,740 | `578aa1e5c7c3403e3f1b899318312656825f5a8cf8a82a40c517b1f4672a01c7` |
+| `aarch64-unknown-linux-gnu` | 9,005,511 | `675b6f89ab532ee1a8a7d48034ccb686724515c6e8c1b6b6a84db3581a94d229` |
+| `x86_64-pc-windows-msvc` | 10,143,181 | `ad55053a7e630b7416aa7f8ea0fc60c6f08b55fbbe0853af42bc4546fc065d0f` |
+| `x86_64-unknown-linux-gnu` | 9,506,932 | `22d90802516497793b0d00f74bacd161ca4b041c028d6b3eb760321b4f21d359` |
+
+The packages are available from the [GitHub prerelease](https://github.com/ZaguanLabs/atlas-scout-mcp/releases/tag/v1.0.0-preview.32) once release assets are uploaded.
+
+---
+
 # Bit Lantern Preview 31 MCPB evidence
 
 The build used the four verified native archives from the [signed manifest](https://download.atlasscout.dev/bitlantern/preview/1.0.0-preview.31/release.json), SHA-256 `466f1e027de3d192dc2cc23ceb65604999351daf58e34be9a6fe45f0a5636f65`. Each package passed manifest validation. Its executable and legal materials matched the corresponding native archive byte for byte.

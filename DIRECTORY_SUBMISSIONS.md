@@ -1,3 +1,11 @@
+# Bit Lantern Preview 32 distribution
+
+The [GitHub prerelease](https://github.com/ZaguanLabs/atlas-scout-mcp/releases/tag/v1.0.0-preview.32)
+contains the four target-specific bundles once the release assets are uploaded. Registry publication
+follows independent download verification of those assets.
+
+---
+
 # Bit Lantern Preview 31 distribution
 
 The [GitHub prerelease](https://github.com/ZaguanLabs/atlas-scout-mcp/releases/tag/v1.0.0-preview.31) contains the four target-specific bundles and SHA256SUMS. A fresh download matched all four package hashes. The [Official MCP Registry version](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.ZaguanLabs%2Fatlas-scout/versions/1.0.0-preview.31) reports active and latest, and its four package URLs, versions, transports and SHA-256 values match server.json. [Registry workflow](https://github.com/ZaguanLabs/atlas-scout-mcp/actions/runs/45891071972)

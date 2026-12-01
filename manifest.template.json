@@ -3,7 +3,7 @@
   "manifest_version": "0.3",
   "name": "bitlantern",
   "display_name": "Bit Lantern",
-  "version": "1.0.0-preview.31",
+  "version": "1.0.0-preview.32",
   "description": "Local, read-only structural code navigation for AI coding agents",
   "long_description": "Bit Lantern builds a local SQLite symbol index and provides bounded definitions, source ranges, references, static call relationships, architecture summaries, and edit-impact evidence over stdio MCP. Free exposes permanent lookup tools; an authorized Pro snapshot adds connected-understanding tools.",
   "author": {
