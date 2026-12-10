@@ -1,6 +1,6 @@
 # Bit Lantern MCP Bundle
 
-This bundle contains the Bit Lantern Preview 32 native MCP server for one
+This bundle contains the Bit Lantern Preview 33 native MCP server for one
 operating-system and CPU target. The host starts it as:
 
 ```text
