@@ -12,6 +12,19 @@ matched the verified native archive.
 | `x86_64-pc-windows-msvc` | 11,693,248 | `fc11c39486c235ece501850959deb517a2a9a5efa8f12fec36135bfacdafeb44` |
 | `x86_64-unknown-linux-gnu` | 10,986,309 | `56aefc48d86879ab5e1340013af97d3bf8cb2f86a82997994bc5f8b27643708e` |
 
+Each fresh download from the [GitHub prerelease](https://github.com/ZaguanLabs/atlas-scout-mcp/releases/tag/v1.0.0-preview.33)
+matched its public checksum. The Linux x86-64 MCPB reported Preview 33 and six Free tools with
+complete input schemas.
+
+The [Official MCP Registry version](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.ZaguanLabs%2Fatlas-scout/versions/1.0.0-preview.33)
+reports active and latest. Its four package URLs, transports, versions, and hashes matched
+the published metadata, including the native manifest digest.
+[Registry publish run](https://github.com/ZaguanLabs/atlas-scout-mcp/actions/runs/48565768277)
+
+The Smithery bundle contains 23,918,297 bytes with SHA-256
+`5cc7c7c724db3f5307bf0eb8b1b28fca0e49027cbbecd77d45d2e2d931a84fae`.
+All four launcher tests passed, and the Linux launcher reported Preview 33.
+
 ---
 
 # Bit Lantern Preview 32 MCPB evidence
