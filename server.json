@@ -3,7 +3,7 @@
   "name": "io.github.ZaguanLabs/atlas-scout",
   "title": "Bit Lantern",
   "description": "Local, read-only structural code navigation and bounded dependency analysis for source repositories.",
-  "version": "1.0.0-preview.33",
+  "version": "1.0.0-preview.34",
   "websiteUrl": "https://bit-lantern.dev/docs",
   "repository": {
     "url": "https://github.com/ZaguanLabs/atlas-scout-mcp",
@@ -22,36 +22,36 @@
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/ZaguanLabs/atlas-scout-mcp/releases/download/v1.0.0-preview.33/bitlantern-mcp-1.0.0-preview.33-aarch64-apple-darwin.mcpb",
-      "version": "1.0.0-preview.33",
-      "fileSha256": "70d309483316324fd8748da6320d5b0ca588489a7d0147ea42b4c7b0d96d0b5a",
+      "identifier": "https://github.com/ZaguanLabs/atlas-scout-mcp/releases/download/v1.0.0-preview.34/bitlantern-mcp-1.0.0-preview.34-aarch64-apple-darwin.mcpb",
+      "version": "1.0.0-preview.34",
+      "fileSha256": "77b8d64008fc83f888da40a363b3f3f46b921084b2f5f0513fe942bfe2e28b93",
       "transport": {
         "type": "stdio"
       }
     },
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/ZaguanLabs/atlas-scout-mcp/releases/download/v1.0.0-preview.33/bitlantern-mcp-1.0.0-preview.33-aarch64-unknown-linux-gnu.mcpb",
-      "version": "1.0.0-preview.33",
-      "fileSha256": "b3efdc2b8d88a241fdc245f7274e38f8f91395cb2d15719a2585843ad6439489",
+      "identifier": "https://github.com/ZaguanLabs/atlas-scout-mcp/releases/download/v1.0.0-preview.34/bitlantern-mcp-1.0.0-preview.34-aarch64-unknown-linux-gnu.mcpb",
+      "version": "1.0.0-preview.34",
+      "fileSha256": "3ace1ccbc3ba42800f8fe7bac03668250dfce08b5c23fcdc492f8e23b4bed74e",
       "transport": {
         "type": "stdio"
       }
     },
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/ZaguanLabs/atlas-scout-mcp/releases/download/v1.0.0-preview.33/bitlantern-mcp-1.0.0-preview.33-x86_64-pc-windows-msvc.mcpb",
-      "version": "1.0.0-preview.33",
-      "fileSha256": "fc11c39486c235ece501850959deb517a2a9a5efa8f12fec36135bfacdafeb44",
+      "identifier": "https://github.com/ZaguanLabs/atlas-scout-mcp/releases/download/v1.0.0-preview.34/bitlantern-mcp-1.0.0-preview.34-x86_64-pc-windows-msvc.mcpb",
+      "version": "1.0.0-preview.34",
+      "fileSha256": "0e865aa94e596497ba856c66a9d3cddb5c5be8f62254a78bd38631e77cc92e01",
       "transport": {
         "type": "stdio"
       }
     },
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/ZaguanLabs/atlas-scout-mcp/releases/download/v1.0.0-preview.33/bitlantern-mcp-1.0.0-preview.33-x86_64-unknown-linux-gnu.mcpb",
-      "version": "1.0.0-preview.33",
-      "fileSha256": "56aefc48d86879ab5e1340013af97d3bf8cb2f86a82997994bc5f8b27643708e",
+      "identifier": "https://github.com/ZaguanLabs/atlas-scout-mcp/releases/download/v1.0.0-preview.34/bitlantern-mcp-1.0.0-preview.34-x86_64-unknown-linux-gnu.mcpb",
+      "version": "1.0.0-preview.34",
+      "fileSha256": "310e0ffac20b5f68b573ea2934dcf470e24e2e4304bf1150834b5a88959b105c",
       "transport": {
         "type": "stdio"
       }
@@ -61,7 +61,7 @@
     "io.modelcontextprotocol.registry/publisher-provided": {
       "com.zaguanlabs.atlasscout": {
         "channel": "preview",
-        "releaseManifestSha256": "790b34c77e7e7a810012cfc9b00fac6ffa0d265edbee1ed21647c0e2dc2a6281",
+        "releaseManifestSha256": "570d6b9db9090ed843568a80b597c46605f20321624528cb22927e5739004c5c",
         "mcpbCli": "@anthropic-ai/mcpb@2.1.2"
       }
     }
