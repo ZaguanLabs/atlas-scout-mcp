@@ -1,3 +1,16 @@
+# Bit Lantern Preview 37 distribution
+
+The [GitHub prerelease](https://github.com/ZaguanLabs/atlas-scout-mcp/releases/tag/v1.0.0-preview.37)
+and [Official MCP Registry version](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.ZaguanLabs%2Fatlas-scout/versions/1.0.0-preview.37)
+are public and verified. The Registry reports Preview 37 active and latest.
+
+The Smithery bundle passed build validation and launcher checks and remains ready for a publisher
+with server write access. The existing [MCP.so submission](https://github.com/chatmcp/mcpso/issues/3397)
+remains open for review. [PulseMCP](https://www.pulsemcp.com/submit) currently pauses submissions
+and listing changes and directs publishers to the Official MCP Registry.
+
+---
+
 # Bit Lantern Preview 34 distribution
 
 The [GitHub prerelease](https://github.com/ZaguanLabs/atlas-scout-mcp/releases/tag/v1.0.0-preview.34)
