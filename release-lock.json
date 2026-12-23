@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.0-preview.34",
-  "tag": "v1.0.0-preview.34",
+  "version": "1.0.0-preview.37",
+  "tag": "v1.0.0-preview.37",
   "releaseManifest": {
-    "url": "https://download.atlasscout.dev/bitlantern/preview/1.0.0-preview.34/release.json",
-    "sha256": "570d6b9db9090ed843568a80b597c46605f20321624528cb22927e5739004c5c"
+    "url": "https://download.atlasscout.dev/bitlantern/preview/1.0.0-preview.37/release.json",
+    "sha256": "21ade06a891d6b9370bc57197bc5c50253fb2405a3302e5da959dd8ac33d6471"
   },
   "mcpbCliVersion": "2.1.2",
   "artifacts": [
     {
       "target": "aarch64-apple-darwin",
-      "filename": "bitlantern-1.0.0-preview.34-aarch64-apple-darwin.tar.gz",
-      "bytes": 21053795,
-      "sha256": "2e11a5d7b6a3424c7f6a3decf68898a208014cd270694d81909beb701f0cd4f5",
+      "filename": "bitlantern-1.0.0-preview.37-aarch64-apple-darwin.tar.gz",
+      "bytes": 22666320,
+      "sha256": "56cf95ea45e9985e5a7c0c829ec3aa59582422cad98cb8b2b3a102fcaf2b621b",
       "platform": "darwin",
       "binary": "bitlantern"
     },
     {
       "target": "aarch64-unknown-linux-gnu",
-      "filename": "bitlantern-1.0.0-preview.34-aarch64-unknown-linux-gnu.tar.gz",
-      "bytes": 20656979,
-      "sha256": "db43a4934de907968e0f673f402b34f9ac672631cb0e4637f9b6582c2d7d113b",
+      "filename": "bitlantern-1.0.0-preview.37-aarch64-unknown-linux-gnu.tar.gz",
+      "bytes": 21692191,
+      "sha256": "708859273ed2b7a385e641ee75968ea048b9e7c91d980be0afcd92db3fb050ff",
       "platform": "linux",
       "binary": "bitlantern"
     },
     {
       "target": "x86_64-pc-windows-msvc",
-      "filename": "bitlantern-1.0.0-preview.34-x86_64-pc-windows-msvc.zip",
-      "bytes": 22185493,
-      "sha256": "7aa28d6ee507f8a5a6eee8986512fa3f6a775fe2e9beb1ad1cfe5720ab1c0c0e",
+      "filename": "bitlantern-1.0.0-preview.37-x86_64-pc-windows-msvc.zip",
+      "bytes": 24329432,
+      "sha256": "b8d8f1fb2f8fbd479b26166606e87be3ea600de77a53625c4b41f3dde852ba0c",
       "platform": "win32",
       "binary": "bitlantern.exe"
     },
     {
       "target": "x86_64-unknown-linux-gnu",
-      "filename": "bitlantern-1.0.0-preview.34-x86_64-unknown-linux-gnu.tar.gz",
-      "bytes": 21564289,
-      "sha256": "0832d81d6d9d19b0c22c51a1bf242f96a2f9a78ee9d3879c95bba1b6859bf017",
+      "filename": "bitlantern-1.0.0-preview.37-x86_64-unknown-linux-gnu.tar.gz",
+      "bytes": 22961988,
+      "sha256": "9778b08fe2f76a6ea8cca67bdb3d7d08fd68bea1c246cd9ea0fcfd5037a3bdf0",
       "platform": "linux",
       "binary": "bitlantern"
     }

@@ -1,3 +1,19 @@
+# Bit Lantern Preview 37 MCPB evidence
+
+All four packages were built from the [signed native manifest](https://download.atlasscout.dev/bitlantern/preview/1.0.0-preview.37/release.json).
+The manifest SHA-256 is `21ade06a891d6b9370bc57197bc5c50253fb2405a3302e5da959dd8ac33d6471`.
+Each package passed manifest validation and its bundled executable and legal documents
+matched the verified native archive.
+
+| Target | MCPB bytes | MCPB SHA-256 |
+|---|---:|---|
+| `aarch64-apple-darwin` | 11,976,696 | `94405699df9304c728a5d95aadf1444f14c3afb56b7d80a3fc648e2ba7557c18` |
+| `aarch64-unknown-linux-gnu` | 11,019,094 | `396b44b9a179c3ecbf2a452c48faed55fece30f9e368654f2d023239f7f12633` |
+| `x86_64-pc-windows-msvc` | 12,872,063 | `0f1802f37e3120ba90a0d69912e3e3c6ec703da63f82493e848d90c3966f0dc6` |
+| `x86_64-unknown-linux-gnu` | 11,779,285 | `32dd44166b40c334637a77007f683099ed62ea4e0d7465a0533dcebc9a4c5f0c` |
+
+---
+
 # Bit Lantern Preview 34 MCPB evidence
 
 All four packages were built from the [signed native manifest](https://download.atlasscout.dev/bitlantern/preview/1.0.0-preview.34/release.json).

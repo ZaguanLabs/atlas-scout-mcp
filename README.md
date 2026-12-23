@@ -6,7 +6,7 @@ This repository contains the inspectable packaging metadata and locked build
 recipe used to publish Bit Lantern to the official MCP Registry.
 
 Bit Lantern is a local, read-only MCP server for structural code navigation. It
-builds a disposable SQLite index inside each workspace and provides bounded
+builds a disposable HPQL index inside each workspace and provides bounded
 definitions, exact source ranges, references, static call relationships,
 architecture summaries, and edit-impact evidence to connected coding agents.
 
@@ -19,7 +19,7 @@ asset matching your operating system and CPU architecture. Each bundle starts:
 bitlantern mcp
 ```
 
-The current Preview 34 target matrix is:
+The current Preview 37 target matrix is:
 
 | Target | Minimum platform |
 |---|---|
@@ -34,7 +34,7 @@ and do not weaken operating-system or organization security controls.
 
 ## Reproduce the MCPB artifacts
 
-The build is locked to Bit Lantern `1.0.0-preview.34`, the exact signed public
+The build is locked to Bit Lantern `1.0.0-preview.37`, the exact signed public
 release-manifest digest, all four source-archive digests and byte lengths, and
 `@anthropic-ai/mcpb` `2.1.2`.
 
@@ -45,7 +45,7 @@ Requirements: Bash, curl, jq, Node.js/npm, sha256sum, tar, and unzip.
 (cd dist/packages && sha256sum --check SHA256SUMS)
 ```
 
-The script downloads only immutable Preview 34 release objects from
+The script downloads only immutable Preview 37 release objects from
 `download.atlasscout.dev`, verifies them before extraction, and packages one
 native target per `.mcpb` file. Generated artifacts remain under `dist/` and
 are not committed to Git.
@@ -77,7 +77,7 @@ clients are recorded in `server.json` and `RELEASE_EVIDENCE.md`.
 
 The source archives additionally provide OpenPGP signatures, Sigstore bundles,
 SPDX SBOMs, and aggregate checksums through the [signed public release
-manifest](https://download.atlasscout.dev/bitlantern/preview/1.0.0-preview.34/release.json).
+manifest](https://download.atlasscout.dev/bitlantern/preview/1.0.0-preview.37/release.json).
 
 ## Licensing boundary
 

@@ -1,6 +1,6 @@
 # Bit Lantern MCP Bundle
 
-This bundle contains the Bit Lantern Preview 34 native MCP server for one
+This bundle contains the Bit Lantern Preview 37 native MCP server for one
 operating-system and CPU target. The host starts it as:
 
 ```text
@@ -8,7 +8,7 @@ bitlantern mcp
 ```
 
 Bit Lantern indexes the active workspace locally and writes a disposable
-SQLite index beneath `.bitlantern/index/`. It does not execute repository code,
+HPQL index beneath `.bitlantern/index/`. It does not execute repository code,
 hooks, package scripts, builds, or tests.
 
 The runtime is proprietary software. Installing or using it is subject to the
